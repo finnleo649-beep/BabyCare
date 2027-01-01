@@ -2,9 +2,11 @@
 
 一个使用 **Swift + SwiftUI** 编写、最低支持 **iOS 17** 的本地母婴育儿管理 Demo。应用使用 SwiftData 保存宝宝资料、成长记录、喂养记录和睡眠记录，使用 Swift Charts 展示成长曲线，不依赖任何第三方或付费 SDK。
 
+[![iOS CI](https://github.com/finnleo649-beep/BabyCare/actions/workflows/ios-ci.yml/badge.svg?branch=main)](https://github.com/finnleo649-beep/BabyCare/actions/workflows/ios-ci.yml)
+
 > **医疗安全声明**：本应用是育儿记录工具，不是医疗诊断工具。成长数据仅用于记录和展示，不构成医疗建议，也不用于判断宝宝是否患病或发育是否正常。如对宝宝的健康状况有疑问，请咨询专业医疗人员。
 
-> **当前验证状态**：项目在 Windows 上生成。本机没有 Swift、Xcode 或 iOS 模拟器，因此**尚未在 macOS 上编译、运行或执行 XCTest**。已完成资源、图标、源码结构和 Xcode 工程引用的静态校验；GitHub Actions 的 macOS 编译/测试工作流已经写入工程，但尚未推送到 GitHub 实际运行。真实编译与运行结果需要在 Mac 或 GitHub Actions 上确认，详见[GitHub Actions 云端编译与测试](#github-actions-云端编译与测试windows-用户)、[构建与验证状态](#构建与验证状态)和[Mac 打开与运行步骤](#mac-打开与运行步骤)。
+> **当前验证状态**：源码最初在 Windows 上生成；Windows 本机没有 Swift/Xcode，但 **GitHub Actions 的 macOS Runner 已成功完成真实编译并运行全部 XCTest**。2027-01-01 的运行使用 Xcode 26.6、Swift 6.3.3 编译器与 iPhone Air（iOS 26.5）模拟器，**6 个测试套件共 36 个测试、0 失败，输出 `TEST SUCCEEDED`**。运行记录见 [iOS CI #53136573629](https://github.com/finnleo649-beep/BabyCare/actions/runs/53136573629)。尚未人工在 Xcode 模拟器里点按验证 UI/交互，也尚未在 iOS 17.x 运行时或真机上执行；详见[构建与验证状态](#构建与验证状态)。
 
 ## 功能概览
 
@@ -238,7 +240,7 @@ BabyCare/
 | `SampleDataSeederTests` | 首次播种数量与关联、全部为模拟标记、无未来记录、重复调用不重复播种；清除模拟记录后用户新增的三类记录与宝宝资料仍保留 |
 | `PersistenceTests` | 内存存储插入/删除/保存；临时磁盘存储关闭后重新打开仍能读到资料与成长记录 |
 
-> 这些测试**尚未执行**，因为生成环境没有 Swift/Xcode。测试数量和通过情况需在 Mac 上用 Cmd+U 或上面的 `xcodebuild test` 确认。
+> **云端执行结果（2027-01-01）**：这些测试已在 GitHub Actions 的 macOS Runner 上实际执行——Xcode 26.6、Swift 6.3.3 编译器、iPhone Air（iOS 26.5）模拟器，6 个测试套件共 **36 个测试、0 失败**，输出 `TEST SUCCEEDED`。运行日志见 [iOS CI 运行记录](https://github.com/finnleo649-beep/BabyCare/actions/runs/53136573629)。本次 CI 使用的是 iOS 26.5 模拟器，尚未在 iOS 17.x 运行时或真机上执行；完整分套件结果见[已在 GitHub Actions 验证](#已在-github-actions-验证)。
 
 ### Mac 上执行测试
 
@@ -356,7 +358,7 @@ git config user.email "你的邮箱"
    - 最后的 `xcodebuild test` 输出：编译错误、测试失败信息或 `** TEST SUCCEEDED **`。
 4. 首次运行可能需要几分钟（启动模拟器、编译及运行测试）。若失败，把第一段 `error:` / `BUILD FAILED` / `TEST FAILED` 日志贴回来即可逐项修复。
 
-> 当前状态：工作流文件与脚本已经生成，并在 Windows 上做了 YAML 与 Shell 语法校验；**尚未推送到 GitHub 实际运行，具体编译与测试结果未知**。实际 Xcode 版本、可用模拟器名称和运行时长由 GitHub 当时的 Runner 镜像决定。私有仓库的 Actions 用量受 GitHub 套餐额度约束，公开仓库通常免费，具体以 GitHub 当前计费规则为准。
+> 当前状态（2027-01-01）：工作流已实际运行成功。Runner 使用 Xcode 26.6（Build 17F113）、Swift 6.3.3 编译器、iPhone Air（iOS 26.5）模拟器；6 个测试套件共 36 个 XCTest 全部通过（0 失败）。详见 [iOS CI #53136573629](https://github.com/finnleo649-beep/BabyCare/actions/runs/53136573629) 及[已在 GitHub Actions 验证](#已在-github-actions-验证)。实际 Xcode 版本、可用模拟器名称和运行时长由 GitHub 当时的 Runner 镜像决定；私有仓库的 Actions 用量受 GitHub 套餐额度约束，公开仓库通常免费，具体以 GitHub 当前计费规则为准。
 
 ## 构建与验证状态
 
@@ -368,20 +370,40 @@ git config user.email "你的邮箱"
 - 校验共享 scheme XML 可解析，并引用两个真实 target ID。
 - 校验 Asset Catalog JSON、AppIcon 为 1024×1024 的不透明 RGB PNG、AccentColor 配置。
 - 人工复核所有页面的类型引用、SwiftData 调用、导航/弹窗、空状态与验证分支。
-- `.github/workflows/ios-ci.yml` 通过 PyYAML 语法解析，`.github/scripts/run-ios-ci.sh` 通过 Git Bash 的 `bash -n` 语法检查；**工作流尚未在 GitHub 上实际运行**。
+- `.github/workflows/ios-ci.yml` 通过 PyYAML 语法解析，`.github/scripts/run-ios-ci.sh` 通过 Git Bash 的 `bash -n` 语法检查；工作流随后已在 GitHub Actions 上实际运行成功（见下节）。
 
-### 必须在 Mac/Xcode 确认、当前尚未验证
+### 已在 GitHub Actions 验证
 
-1. **真实编译**：40 个 Swift 文件在 Xcode 15+ 的 Swift 5.9 编译器下是否存在类型错误、SwiftUI 泛型/重载歧义或 SDK 版本差异；测试 target 是否能正确链接应用。静态校验不能替代编译。
-2. **SwiftData 运行时**：`ModelContainer` 能否在默认磁盘位置创建；`@Model` 与自定义 `id: UUID` 的组合是否按预期工作；首次播种、重启后读取、删除、编辑保存、清除模拟记录、磁盘测试能否通过。
-3. **Xcode 工程打开**：手写的 `project.pbxproj` 是否被具体 Xcode 版本无警告地接受，共享 scheme 是否自动显示，测试 target 的 `TEST_HOST`/`BUNDLE_LOADER` 是否工作。工程格式目标是 Xcode 15+，但未实际打开验证。
-4. **Swift Charts**：曲线在空数据/单点/多点时的坐标轴与标签、不同数据量下的可读性，以及浅色外观下的实际绘制。
-5. **布局适配**：在 iPhone SE (3rd gen)、iPhone 15/16 标准尺寸与 Pro Max 上检查首页卡片高度、长年龄/长时长换行、三列成长摘要、五个 Tab 标签、表单键盘遮挡、Dynamic Type 较大字号以及 Safe Area。
-6. **交互流程**：需要验证表单弹起/收起、键盘「完成」、Picker 分段控件、`.sheet(item:)` 在记录详情与新增之间切换、删除确认弹窗、开始/结束/放弃睡眠的提示。
-7. **时间边界**：修改模拟器时区/日期跨午夜时统计是否刷新；切换模拟器时区后出生日期与成长日期是否仍显示同一天；把模拟器日历改为佛历/日本历等非公历后日期选择与显示的兼容性（单元测试只覆盖佛历的日期字段转换，不代表所有系统日历显示已验证）；月末出生年龄；进行中睡眠跨午夜；设备时钟拨回时结束睡眠的错误提示；系统语言/地区小数分隔符下的解析。
-8. **资源与配置**：应用图标在主屏/设置中的实际显示、中文显示名「宝宝成长记」、AccentColor 是否生效、仅竖屏、仅浅色、无图标透明度警告。
-9. **真机**：签名 Team、Bundle ID 唯一性、iOS 17+ 真机运行、本地数据随应用生命周期保留。
-10. **测试执行**：6 个测试文件能否在模拟器上全部通过，特别是 `PersistenceTests` 的磁盘关闭重开测试与 XCTest 对临时目录的清理。
+2027-01-01 的 [iOS CI 运行 #53136573629](https://github.com/finnleo649-beep/BabyCare/actions/runs/53136573629) 在 GitHub 提供的 `macos-latest` Runner 上成功完成（代码提交 `b7d0cb4`）：
+
+- **真实编译与链接**：应用 target 与测试 target 在 macOS 上由 **Xcode 26.6（Build 17F113）** 编译，测试宿主正常启动并运行，`xcodebuild test` 返回 `TEST SUCCEEDED`。
+- **XCTest 全量通过**：6 个测试文件、6 个测试套件合计 **36 个测试、0 失败**：
+
+| 测试套件 | 通过数量 |
+|---|---:|
+| `BabyAgeCalculatorTests` | 9 |
+| `DailyStatisticsTests` | 8 |
+| `GrowthSummaryTests` | 2 |
+| `PersistenceTests` | 2 |
+| `RecordValidatorTests` | 12 |
+| `SampleDataSeederTests` | 3 |
+
+- **测试环境**：Swift 6.3.3 编译器（工程仍以 Swift 5 语言模式编译）、iPhone Air 模拟器（iOS 26.5）。
+- **覆盖内容**：年龄与日期锚点、跨午夜睡眠、校验边界、首次播种与重复播种、模拟记录清理、SwiftData 插入/删除/保存、磁盘存储关闭重开。`PersistenceTests` 与 `SampleDataSeederTests` 在 CI 中均通过。
+- **工程可被命令行读取**：`xcodebuild` 成功解析手写 `.xcodeproj` 与共享 scheme `BabyCare`，`TEST_HOST` / `BUNDLE_LOADER` 配置生效。
+
+**未由这次 CI 覆盖**：Xcode 15 的具体版本、iOS 17.x 模拟器/真机运行时、手动 UI 点击路径、截图、真机签名。本次结论基于 Xcode 26.6 与 iOS 26.5 模拟器；部署目标仍为 iOS 17.0，最低运行版本仍需在 iOS 17 环境验证。
+
+### 仍需要在 Mac/真机上人工验证
+
+1. **iOS 17.x 运行时**：应在 Xcode 中安装 iOS 17 运行时或使用 iOS 17 真机，确认最低部署目标下的运行时行为；CI 目前只用了 iOS 26.5 模拟器。
+2. **在 Xcode GUI 打开工程**：CI 用 xcodebuild 成功解析；尚未人工在 Xcode 15/26 GUI 里检查导航器显示、签名界面无警告、scheme 自动出现等体验。
+3. **Swift Charts 与全部页面 UI**：曲线在空数据/单点/多点时的坐标轴与标签、不同数据量下的可读性，以及浅色外观下的实际绘制效果。
+4. **布局适配**：在 iPhone SE (3rd gen)、标准尺寸与 Pro Max 上检查首页卡片高度、长年龄/长时长换行、三列成长摘要、五个 Tab 标签、表单键盘遮挡、Dynamic Type 较大字号以及 Safe Area。
+5. **交互流程**：表单弹起/收起、键盘「完成」、Picker 分段控件、`.sheet(item:)` 在记录详情与新增之间切换、删除确认弹窗、开始/结束/放弃睡眠、保存模拟资料确认、清除模拟记录、退出重开数据保留。单元测试覆盖数据层，不等于手动点击路径已验证。
+6. **日期/日历的实际界面行为**：CI 单元测试已验证 `DateOnly` 在 Tokyo / Los Angeles / Buddhist 日历下的换算、跨午夜睡眠、月末年龄；仍需在模拟器中实际切换时区、日历和日期，检查 DatePicker、Charts 轴标签与页面刷新。
+7. **资源与配置**：应用图标在主屏/设置中的实际显示、中文显示名「宝宝成长记」、AccentColor 是否生效、仅竖屏、仅浅色、无图标透明度警告；这些配置已参与编译，但仍应人工目视确认。
+8. **真机**：签名 Team、唯一 Bundle ID、iOS 17+ 真机运行、本地数据随应用生命周期保留。
 
 ### 当前版本明确未实现/限制
 
