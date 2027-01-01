@@ -1,0 +1,621 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BC0000000000000000000026 /* AppInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000025 /* AppInfo.swift */; };
+		BC0000000000000000000028 /* BabyCareApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000027 /* BabyCareApp.swift */; };
+		BC000000000000000000002A /* BabyProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000029 /* BabyProfile.swift */; };
+		BC000000000000000000002C /* FeedingRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000002B /* FeedingRecord.swift */; };
+		BC000000000000000000002E /* GrowthRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000002D /* GrowthRecord.swift */; };
+		BC0000000000000000000030 /* SleepRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000002F /* SleepRecord.swift */; };
+		BC0000000000000000000032 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000031 /* ContentView.swift */; };
+		BC0000000000000000000034 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000033 /* MainTabView.swift */; };
+		BC0000000000000000000036 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000035 /* HomeView.swift */; };
+		BC0000000000000000000038 /* AddGrowthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000037 /* AddGrowthView.swift */; };
+		BC000000000000000000003A /* GrowthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000039 /* GrowthView.swift */; };
+		BC000000000000000000003C /* AddFeedingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000003B /* AddFeedingView.swift */; };
+		BC000000000000000000003E /* FeedingDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000003D /* FeedingDetailView.swift */; };
+		BC0000000000000000000040 /* FeedingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000003F /* FeedingView.swift */; };
+		BC0000000000000000000042 /* SleepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000041 /* SleepView.swift */; };
+		BC0000000000000000000044 /* EditProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000043 /* EditProfileView.swift */; };
+		BC0000000000000000000046 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000045 /* ProfileView.swift */; };
+		BC0000000000000000000048 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000047 /* AppTheme.swift */; };
+		BC000000000000000000004A /* AvatarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000049 /* AvatarView.swift */; };
+		BC000000000000000000004C /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000004B /* EmptyStateView.swift */; };
+		BC000000000000000000004E /* FeedingRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000004D /* FeedingRowView.swift */; };
+		BC0000000000000000000050 /* GrowthChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000004F /* GrowthChartView.swift */; };
+		BC0000000000000000000052 /* InfoRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000051 /* InfoRow.swift */; };
+		BC0000000000000000000054 /* MetricCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000053 /* MetricCard.swift */; };
+		BC0000000000000000000056 /* QuickActionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000055 /* QuickActionButton.swift */; };
+		BC0000000000000000000058 /* SampleBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000057 /* SampleBadge.swift */; };
+		BC000000000000000000005A /* SectionHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000059 /* SectionHeaderView.swift */; };
+		BC000000000000000000005C /* BabyAgeCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000005B /* BabyAgeCalculator.swift */; };
+		BC000000000000000000005E /* DailyStatistics.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000005D /* DailyStatistics.swift */; };
+		BC0000000000000000000060 /* DisplayFormatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000005F /* DisplayFormatters.swift */; };
+		BC0000000000000000000062 /* GrowthSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000061 /* GrowthSummary.swift */; };
+		BC0000000000000000000064 /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000063 /* PersistenceController.swift */; };
+		BC0000000000000000000066 /* RecordValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000065 /* RecordValidator.swift */; };
+		BC0000000000000000000068 /* SampleDataSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000067 /* SampleDataSeeder.swift */; };
+		BC000000000000000000006A /* BabyAgeCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000069 /* BabyAgeCalculatorTests.swift */; };
+		BC000000000000000000006C /* DailyStatisticsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000006B /* DailyStatisticsTests.swift */; };
+		BC000000000000000000006E /* GrowthSummaryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000006D /* GrowthSummaryTests.swift */; };
+		BC0000000000000000000070 /* PersistenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000006F /* PersistenceTests.swift */; };
+		BC0000000000000000000072 /* RecordValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000071 /* RecordValidatorTests.swift */; };
+		BC0000000000000000000074 /* SampleDataSeederTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000073 /* SampleDataSeederTests.swift */; };
+		BC0000000000000000000076 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000075 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BC0000000000000000000010 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BC0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BC0000000000000000000005;
+			remoteInfo = BabyCare;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		BC0000000000000000000025 /* AppInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppInfo.swift; sourceTree = "<group>"; };
+		BC0000000000000000000027 /* BabyCareApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyCareApp.swift; sourceTree = "<group>"; };
+		BC0000000000000000000029 /* BabyProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyProfile.swift; sourceTree = "<group>"; };
+		BC000000000000000000002B /* FeedingRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedingRecord.swift; sourceTree = "<group>"; };
+		BC000000000000000000002D /* GrowthRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrowthRecord.swift; sourceTree = "<group>"; };
+		BC000000000000000000002F /* SleepRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepRecord.swift; sourceTree = "<group>"; };
+		BC0000000000000000000031 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BC0000000000000000000033 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		BC0000000000000000000035 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		BC0000000000000000000037 /* AddGrowthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddGrowthView.swift; sourceTree = "<group>"; };
+		BC0000000000000000000039 /* GrowthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrowthView.swift; sourceTree = "<group>"; };
+		BC000000000000000000003B /* AddFeedingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddFeedingView.swift; sourceTree = "<group>"; };
+		BC000000000000000000003D /* FeedingDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedingDetailView.swift; sourceTree = "<group>"; };
+		BC000000000000000000003F /* FeedingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedingView.swift; sourceTree = "<group>"; };
+		BC0000000000000000000041 /* SleepView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepView.swift; sourceTree = "<group>"; };
+		BC0000000000000000000043 /* EditProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileView.swift; sourceTree = "<group>"; };
+		BC0000000000000000000045 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		BC0000000000000000000047 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		BC0000000000000000000049 /* AvatarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarView.swift; sourceTree = "<group>"; };
+		BC000000000000000000004B /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		BC000000000000000000004D /* FeedingRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedingRowView.swift; sourceTree = "<group>"; };
+		BC000000000000000000004F /* GrowthChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrowthChartView.swift; sourceTree = "<group>"; };
+		BC0000000000000000000051 /* InfoRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoRow.swift; sourceTree = "<group>"; };
+		BC0000000000000000000053 /* MetricCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetricCard.swift; sourceTree = "<group>"; };
+		BC0000000000000000000055 /* QuickActionButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickActionButton.swift; sourceTree = "<group>"; };
+		BC0000000000000000000057 /* SampleBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleBadge.swift; sourceTree = "<group>"; };
+		BC0000000000000000000059 /* SectionHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SectionHeaderView.swift; sourceTree = "<group>"; };
+		BC000000000000000000005B /* BabyAgeCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyAgeCalculator.swift; sourceTree = "<group>"; };
+		BC000000000000000000005D /* DailyStatistics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyStatistics.swift; sourceTree = "<group>"; };
+		BC000000000000000000005F /* DisplayFormatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayFormatters.swift; sourceTree = "<group>"; };
+		BC0000000000000000000061 /* GrowthSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrowthSummary.swift; sourceTree = "<group>"; };
+		BC0000000000000000000063 /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		BC0000000000000000000065 /* RecordValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordValidator.swift; sourceTree = "<group>"; };
+		BC0000000000000000000067 /* SampleDataSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleDataSeeder.swift; sourceTree = "<group>"; };
+		BC0000000000000000000069 /* BabyAgeCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyAgeCalculatorTests.swift; sourceTree = "<group>"; };
+		BC000000000000000000006B /* DailyStatisticsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyStatisticsTests.swift; sourceTree = "<group>"; };
+		BC000000000000000000006D /* GrowthSummaryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrowthSummaryTests.swift; sourceTree = "<group>"; };
+		BC000000000000000000006F /* PersistenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceTests.swift; sourceTree = "<group>"; };
+		BC0000000000000000000071 /* RecordValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordValidatorTests.swift; sourceTree = "<group>"; };
+		BC0000000000000000000073 /* SampleDataSeederTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleDataSeederTests.swift; sourceTree = "<group>"; };
+		BC0000000000000000000075 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BC0000000000000000000007 /* BabyCare.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BabyCare.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC0000000000000000000008 /* BabyCareTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BabyCareTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BC000000000000000000000A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC000000000000000000000D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BC0000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				BC000000000000000000001A /* App */,
+				BC000000000000000000001B /* Models */,
+				BC000000000000000000001C /* Views */,
+				BC0000000000000000000022 /* Components */,
+				BC0000000000000000000023 /* Services */,
+				BC0000000000000000000004 /* Resources */,
+				BC0000000000000000000024 /* Tests */,
+				BC0000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BC000000000000000000001A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000025 /* AppInfo.swift */,
+				BC0000000000000000000027 /* BabyCareApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		BC000000000000000000001B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000029 /* BabyProfile.swift */,
+				BC000000000000000000002B /* FeedingRecord.swift */,
+				BC000000000000000000002D /* GrowthRecord.swift */,
+				BC000000000000000000002F /* SleepRecord.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		BC000000000000000000001C /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000031 /* ContentView.swift */,
+				BC0000000000000000000033 /* MainTabView.swift */,
+				BC000000000000000000001D /* Home */,
+				BC000000000000000000001E /* Growth */,
+				BC000000000000000000001F /* Feeding */,
+				BC0000000000000000000020 /* Sleep */,
+				BC0000000000000000000021 /* Profile */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		BC000000000000000000001D /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000035 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		BC000000000000000000001E /* Growth */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000037 /* AddGrowthView.swift */,
+				BC0000000000000000000039 /* GrowthView.swift */,
+			);
+			path = Growth;
+			sourceTree = "<group>";
+		};
+		BC000000000000000000001F /* Feeding */ = {
+			isa = PBXGroup;
+			children = (
+				BC000000000000000000003B /* AddFeedingView.swift */,
+				BC000000000000000000003D /* FeedingDetailView.swift */,
+				BC000000000000000000003F /* FeedingView.swift */,
+			);
+			path = Feeding;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000020 /* Sleep */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000041 /* SleepView.swift */,
+			);
+			path = Sleep;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000021 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000043 /* EditProfileView.swift */,
+				BC0000000000000000000045 /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000022 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000047 /* AppTheme.swift */,
+				BC0000000000000000000049 /* AvatarView.swift */,
+				BC000000000000000000004B /* EmptyStateView.swift */,
+				BC000000000000000000004D /* FeedingRowView.swift */,
+				BC000000000000000000004F /* GrowthChartView.swift */,
+				BC0000000000000000000051 /* InfoRow.swift */,
+				BC0000000000000000000053 /* MetricCard.swift */,
+				BC0000000000000000000055 /* QuickActionButton.swift */,
+				BC0000000000000000000057 /* SampleBadge.swift */,
+				BC0000000000000000000059 /* SectionHeaderView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000023 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BC000000000000000000005B /* BabyAgeCalculator.swift */,
+				BC000000000000000000005D /* DailyStatistics.swift */,
+				BC000000000000000000005F /* DisplayFormatters.swift */,
+				BC0000000000000000000061 /* GrowthSummary.swift */,
+				BC0000000000000000000063 /* PersistenceController.swift */,
+				BC0000000000000000000065 /* RecordValidator.swift */,
+				BC0000000000000000000067 /* SampleDataSeeder.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000024 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000069 /* BabyAgeCalculatorTests.swift */,
+				BC000000000000000000006B /* DailyStatisticsTests.swift */,
+				BC000000000000000000006D /* GrowthSummaryTests.swift */,
+				BC000000000000000000006F /* PersistenceTests.swift */,
+				BC0000000000000000000071 /* RecordValidatorTests.swift */,
+				BC0000000000000000000073 /* SampleDataSeederTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000004 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000075 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000007 /* BabyCare.app */,
+				BC0000000000000000000008 /* BabyCareTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BC0000000000000000000005 /* BabyCare */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC0000000000000000000012 /* Build configuration list for PBXNativeTarget "BabyCare" */;
+			buildPhases = (
+				BC0000000000000000000009 /* Sources */,
+				BC000000000000000000000A /* Frameworks */,
+				BC000000000000000000000B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BabyCare;
+			productName = BabyCare;
+			productReference = BC0000000000000000000007 /* BabyCare.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BC0000000000000000000006 /* BabyCareTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC0000000000000000000013 /* Build configuration list for PBXNativeTarget "BabyCareTests" */;
+			buildPhases = (
+				BC000000000000000000000C /* Sources */,
+				BC000000000000000000000D /* Frameworks */,
+				BC000000000000000000000E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BC000000000000000000000F /* PBXTargetDependency */,
+			);
+			name = BabyCareTests;
+			productName = BabyCareTests;
+			productReference = BC0000000000000000000008 /* BabyCareTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BC0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					BC0000000000000000000005 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					BC0000000000000000000006 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = BC0000000000000000000005;
+					};
+				};
+			};
+			buildConfigurationList = BC0000000000000000000011 /* Build configuration list for PBXProject "BabyCare" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BC0000000000000000000002;
+			productRefGroup = BC0000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BC0000000000000000000005 /* BabyCare */,
+				BC0000000000000000000006 /* BabyCareTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BC000000000000000000000B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC0000000000000000000076 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC000000000000000000000E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BC0000000000000000000009 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC0000000000000000000026 /* AppInfo.swift in Sources */,
+				BC0000000000000000000028 /* BabyCareApp.swift in Sources */,
+				BC000000000000000000002A /* BabyProfile.swift in Sources */,
+				BC000000000000000000002C /* FeedingRecord.swift in Sources */,
+				BC000000000000000000002E /* GrowthRecord.swift in Sources */,
+				BC0000000000000000000030 /* SleepRecord.swift in Sources */,
+				BC0000000000000000000032 /* ContentView.swift in Sources */,
+				BC0000000000000000000034 /* MainTabView.swift in Sources */,
+				BC0000000000000000000036 /* HomeView.swift in Sources */,
+				BC0000000000000000000038 /* AddGrowthView.swift in Sources */,
+				BC000000000000000000003A /* GrowthView.swift in Sources */,
+				BC000000000000000000003C /* AddFeedingView.swift in Sources */,
+				BC000000000000000000003E /* FeedingDetailView.swift in Sources */,
+				BC0000000000000000000040 /* FeedingView.swift in Sources */,
+				BC0000000000000000000042 /* SleepView.swift in Sources */,
+				BC0000000000000000000044 /* EditProfileView.swift in Sources */,
+				BC0000000000000000000046 /* ProfileView.swift in Sources */,
+				BC0000000000000000000048 /* AppTheme.swift in Sources */,
+				BC000000000000000000004A /* AvatarView.swift in Sources */,
+				BC000000000000000000004C /* EmptyStateView.swift in Sources */,
+				BC000000000000000000004E /* FeedingRowView.swift in Sources */,
+				BC0000000000000000000050 /* GrowthChartView.swift in Sources */,
+				BC0000000000000000000052 /* InfoRow.swift in Sources */,
+				BC0000000000000000000054 /* MetricCard.swift in Sources */,
+				BC0000000000000000000056 /* QuickActionButton.swift in Sources */,
+				BC0000000000000000000058 /* SampleBadge.swift in Sources */,
+				BC000000000000000000005A /* SectionHeaderView.swift in Sources */,
+				BC000000000000000000005C /* BabyAgeCalculator.swift in Sources */,
+				BC000000000000000000005E /* DailyStatistics.swift in Sources */,
+				BC0000000000000000000060 /* DisplayFormatters.swift in Sources */,
+				BC0000000000000000000062 /* GrowthSummary.swift in Sources */,
+				BC0000000000000000000064 /* PersistenceController.swift in Sources */,
+				BC0000000000000000000066 /* RecordValidator.swift in Sources */,
+				BC0000000000000000000068 /* SampleDataSeeder.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC000000000000000000000C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC000000000000000000006A /* BabyAgeCalculatorTests.swift in Sources */,
+				BC000000000000000000006C /* DailyStatisticsTests.swift in Sources */,
+				BC000000000000000000006E /* GrowthSummaryTests.swift in Sources */,
+				BC0000000000000000000070 /* PersistenceTests.swift in Sources */,
+				BC0000000000000000000072 /* RecordValidatorTests.swift in Sources */,
+				BC0000000000000000000074 /* SampleDataSeederTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BC000000000000000000000F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BC0000000000000000000005 /* BabyCare */;
+			targetProxy = BC0000000000000000000010 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BC0000000000000000000014 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BC0000000000000000000015 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BC0000000000000000000016 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "宝宝成长记";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BabyCare;
+				PRODUCT_MODULE_NAME = BabyCare;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		BC0000000000000000000017 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "宝宝成长记";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BabyCare;
+				PRODUCT_MODULE_NAME = BabyCare;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		BC0000000000000000000018 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BabyCareTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BabyCare.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BabyCare";
+			};
+			name = Debug;
+		};
+		BC0000000000000000000019 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BabyCareTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BabyCare.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BabyCare";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BC0000000000000000000011 /* Build configuration list for PBXProject "BabyCare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000000000000000000014 /* Debug */,
+				BC0000000000000000000015 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BC0000000000000000000012 /* Build configuration list for PBXNativeTarget "BabyCare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000000000000000000016 /* Debug */,
+				BC0000000000000000000017 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BC0000000000000000000013 /* Build configuration list for PBXNativeTarget "BabyCareTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000000000000000000018 /* Debug */,
+				BC0000000000000000000019 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = BC0000000000000000000001 /* Project object */;
+}
