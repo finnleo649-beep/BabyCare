@@ -136,9 +136,24 @@ struct FeedingView: View {
                     FeedingRowView(record: record)
                 }
                 .buttonStyle(.plain)
+                .accessibilityIdentifier("feeding.row")
+                .accessibilityLabel(feedingAccessibilityLabel(for: record))
                 .accessibilityHint("打开喂养详情，可查看备注或删除记录")
             }
         }
+    }
+
+    private func feedingAccessibilityLabel(for record: FeedingRecord) -> String {
+        var parts = [
+            FeedingValueText.typeName(for: record),
+            FeedingValueText.primaryValue(for: record),
+            DateText.time(record.date)
+        ]
+        let note = record.note.trimmingCharacters(in: .whitespacesAndNewlines)
+        if !note.isEmpty {
+            parts.append(note)
+        }
+        return parts.joined(separator: "，")
     }
 }
 

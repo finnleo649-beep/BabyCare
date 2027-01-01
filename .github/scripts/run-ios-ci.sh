@@ -67,10 +67,13 @@ echo "Simulator UDID: $simulator_udid"
 xcrun simctl boot "$simulator_udid" 2>/dev/null || true
 xcrun simctl bootstatus "$simulator_udid" -b
 
+rm -rf "$repo_root/TestResults.xcresult"
+
 xcodebuild \
   -project BabyCare.xcodeproj \
   -scheme BabyCare \
   -configuration Debug \
   -destination "platform=iOS Simulator,id=$simulator_udid" \
   -parallel-testing-enabled NO \
+  -resultBundlePath "$repo_root/TestResults.xcresult" \
   test

@@ -34,6 +34,20 @@
                   ReferencedContainer = "container:BabyCare.xcodeproj">
                </BuildableReference>
          </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+               <BuildableReference
+                  BuildableIdentifier = "primary"
+                  BlueprintIdentifier = "BD0000000000000000000004"
+                  BuildableName = "BabyCareUITests.xctest"
+                  BlueprintName = "BabyCareUITests"
+                  ReferencedContainer = "container:BabyCare.xcodeproj">
+               </BuildableReference>
+         </BuildActionEntry>
       </BuildActionEntries>
    </BuildAction>
    <TestAction
@@ -51,6 +65,17 @@
                   BlueprintIdentifier = "BC0000000000000000000006"
                   BuildableName = "BabyCareTests.xctest"
                   BlueprintName = "BabyCareTests"
+                  ReferencedContainer = "container:BabyCare.xcodeproj">
+               </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+               <BuildableReference
+                  BuildableIdentifier = "primary"
+                  BlueprintIdentifier = "BD0000000000000000000004"
+                  BuildableName = "BabyCareUITests.xctest"
+                  BlueprintName = "BabyCareUITests"
                   ReferencedContainer = "container:BabyCare.xcodeproj">
                </BuildableReference>
          </TestableReference>

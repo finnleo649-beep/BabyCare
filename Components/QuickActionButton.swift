@@ -6,6 +6,7 @@ struct QuickActionButton: View {
     let subtitle: String
     let symbol: String
     let tint: Color
+    let identifier: String
     let action: () -> Void
 
     var body: some View {
@@ -41,5 +42,6 @@ struct QuickActionButton: View {
         }
         .buttonStyle(.plain)
         .accessibilityLabel("\(title)，\(subtitle)")
+        .accessibilityIdentifier(identifier)
     }
 }

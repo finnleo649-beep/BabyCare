@@ -48,10 +48,18 @@
 		BC0000000000000000000072 /* RecordValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000071 /* RecordValidatorTests.swift */; };
 		BC0000000000000000000074 /* SampleDataSeederTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000073 /* SampleDataSeederTests.swift */; };
 		BC0000000000000000000076 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000075 /* Assets.xcassets */; };
+		BD0000000000000000000002 /* BabyCareUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD0000000000000000000001 /* BabyCareUITests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
 		BC0000000000000000000010 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BC0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BC0000000000000000000005;
+			remoteInfo = BabyCare;
+		};
+		BD000000000000000000000C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BC0000000000000000000001 /* Project object */;
 			proxyType = 1;
@@ -104,6 +112,8 @@
 		BC0000000000000000000075 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		BC0000000000000000000007 /* BabyCare.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BabyCare.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BC0000000000000000000008 /* BabyCareTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BabyCareTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BD0000000000000000000001 /* BabyCareUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BabyCareUITests.swift; sourceTree = "<group>"; };
+		BD0000000000000000000003 /* BabyCareUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BabyCareUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -115,6 +125,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		BC000000000000000000000D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD0000000000000000000006 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -256,6 +273,7 @@
 				BC000000000000000000006F /* PersistenceTests.swift */,
 				BC0000000000000000000071 /* RecordValidatorTests.swift */,
 				BC0000000000000000000073 /* SampleDataSeederTests.swift */,
+				BD0000000000000000000001 /* BabyCareUITests.swift */,
 			);
 			path = Tests;
 			sourceTree = "<group>";
@@ -273,6 +291,7 @@
 			children = (
 				BC0000000000000000000007 /* BabyCare.app */,
 				BC0000000000000000000008 /* BabyCareTests.xctest */,
+				BD0000000000000000000003 /* BabyCareUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -315,6 +334,24 @@
 			productReference = BC0000000000000000000008 /* BabyCareTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
+		BD0000000000000000000004 /* BabyCareUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BD0000000000000000000008 /* Build configuration list for PBXNativeTarget "BabyCareUITests" */;
+			buildPhases = (
+				BD0000000000000000000005 /* Sources */,
+				BD0000000000000000000006 /* Frameworks */,
+				BD0000000000000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BD000000000000000000000B /* PBXTargetDependency */,
+			);
+			name = BabyCareUITests;
+			productName = BabyCareUITests;
+			productReference = BD0000000000000000000003 /* BabyCareUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -329,6 +366,10 @@
 						CreatedOnToolsVersion = 15.0;
 					};
 					BC0000000000000000000006 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = BC0000000000000000000005;
+					};
+					BD0000000000000000000004 = {
 						CreatedOnToolsVersion = 15.0;
 						TestTargetID = BC0000000000000000000005;
 					};
@@ -349,6 +390,7 @@
 			targets = (
 				BC0000000000000000000005 /* BabyCare */,
 				BC0000000000000000000006 /* BabyCareTests */,
+				BD0000000000000000000004 /* BabyCareUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -363,6 +405,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		BC000000000000000000000E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD0000000000000000000007 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -426,6 +475,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		BD0000000000000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD0000000000000000000002 /* BabyCareUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -433,6 +490,11 @@
 			isa = PBXTargetDependency;
 			target = BC0000000000000000000005 /* BabyCare */;
 			targetProxy = BC0000000000000000000010 /* PBXContainerItemProxy */;
+		};
+		BD000000000000000000000B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BC0000000000000000000005 /* BabyCare */;
+			targetProxy = BD000000000000000000000C /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -584,6 +646,40 @@
 			};
 			name = Release;
 		};
+		BD0000000000000000000009 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BabyCareUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = BabyCare;
+			};
+			name = Debug;
+		};
+		BD000000000000000000000A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BabyCareUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = BabyCare;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -610,6 +706,15 @@
 			buildConfigurations = (
 				BC0000000000000000000018 /* Debug */,
 				BC0000000000000000000019 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BD0000000000000000000008 /* Build configuration list for PBXNativeTarget "BabyCareUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD0000000000000000000009 /* Debug */,
+				BD000000000000000000000A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

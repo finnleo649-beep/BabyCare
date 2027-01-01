@@ -332,6 +332,7 @@ struct HomeView: View {
                     subtitle: "时长 / 奶量",
                     symbol: "drop.fill",
                     tint: AppTheme.roseDeep,
+                    identifier: "home.quick.feeding",
                     action: { activeSheet = .feeding }
                 )
 
@@ -340,6 +341,7 @@ struct HomeView: View {
                     subtitle: "身高体重头围",
                     symbol: "chart.line.uptrend.xyaxis",
                     tint: AppTheme.apricotDeep,
+                    identifier: "home.quick.growth",
                     action: { activeSheet = .growth }
                 )
 
@@ -348,6 +350,7 @@ struct HomeView: View {
                     subtitle: "开始 / 结束",
                     symbol: "moon.stars.fill",
                     tint: AppTheme.lavender,
+                    identifier: "home.quick.sleep",
                     action: onOpenSleep
                 )
             }

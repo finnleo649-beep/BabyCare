@@ -37,19 +37,22 @@ struct AddGrowthView: View {
                         title: "身高",
                         unit: "cm",
                         placeholder: "例如 63.2",
-                        text: $heightText
+                        text: $heightText,
+                        identifier: "growth.heightField"
                     )
                     measurementRow(
                         title: "体重",
                         unit: "kg",
                         placeholder: "例如 6.8",
-                        text: $weightText
+                        text: $weightText,
+                        identifier: "growth.weightField"
                     )
                     measurementRow(
                         title: "头围",
                         unit: "cm",
                         placeholder: "例如 41.0",
-                        text: $headText
+                        text: $headText,
+                        identifier: "growth.headField"
                     )
                 } header: {
                     Text("测量数据（至少填写一项）")
@@ -101,7 +104,8 @@ struct AddGrowthView: View {
         title: String,
         unit: String,
         placeholder: String,
-        text: Binding<String>
+        text: Binding<String>,
+        identifier: String
     ) -> some View {
         HStack(spacing: 8) {
             Text(title)
@@ -115,6 +119,7 @@ struct AddGrowthView: View {
                 .frame(maxWidth: 130)
                 .focused($isInputFocused)
                 .accessibilityLabel("\(title)（\(unit)）")
+                .accessibilityIdentifier(identifier)
 
             Text(unit)
                 .font(.subheadline)

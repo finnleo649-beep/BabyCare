@@ -152,6 +152,7 @@ struct AddFeedingView: View {
                 .frame(maxWidth: 130)
                 .focused($isInputFocused)
                 .accessibilityLabel("\(title)（\(unit)）")
+                .accessibilityIdentifier("feeding.amountField")
 
             Text(unit)
                 .font(.subheadline)
