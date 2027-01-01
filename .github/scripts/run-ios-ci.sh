@@ -44,7 +44,12 @@ for runtime, devices in data.get("devices", {}).items():
 if not candidates:
     raise SystemExit("No available iPhone simulator with an iOS 17+ runtime was found.")
 
-candidates.sort(key=lambda item: (item[0], item[1]))
+# UI automation is more reliable on the regular iPhone models than on the
+# iPhone Air simulator. Prefer the newest runtime and the shortest non-Air name.
+non_air = [item for item in candidates if "Air" not in item[1]]
+if non_air:
+    candidates = non_air
+candidates.sort(key=lambda item: (item[0], -len(item[1]), item[1]))
 version, name, udid = candidates[-1]
 print(
     "Selected simulator: {} (iOS {})".format(

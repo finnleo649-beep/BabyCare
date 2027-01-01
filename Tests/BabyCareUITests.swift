@@ -6,11 +6,12 @@ final class BabyCareUITests: XCTestCase {
 
     override func setUpWithError() throws {
         continueAfterFailure = false
+        app.launchArguments += ["-UIViewAnimationDragCoefficient", "100"]
         app.launch()
     }
 
     func testSmokeFlow() {
-        require(app.staticTexts["小糯米"], "Home did not finish loading", timeout: 90)
+        waitForHome()
         attachScreenshot("01-home")
 
         // Add a growth record through the Home quick action.
@@ -64,7 +65,7 @@ final class BabyCareUITests: XCTestCase {
 
         app.terminate()
         app.launch()
-        require(app.staticTexts["小糯米"], "App did not relaunch", timeout: 90)
+        waitForHome()
         tapWhenReady(app.tabBars.buttons["睡眠"], "Sleep tab missing after relaunch")
         require(app.staticTexts["正在睡眠中"], "Ongoing sleep was not restored after relaunch", timeout: 30)
         tapWhenReady(app.buttons["结束睡眠"], "End sleep button missing")
@@ -109,6 +110,21 @@ final class BabyCareUITests: XCTestCase {
     }
 
     // MARK: - Helpers
+
+    private func waitForHome(timeout: TimeInterval = 90) {
+        XCTAssertTrue(
+            app.wait(for: .runningForeground, timeout: timeout),
+            "App did not reach the foreground"
+        )
+        // The hosted simulator can take a while to finish its first launch and
+        // expose a stable accessibility tree; let the UI settle before querying.
+        Thread.sleep(forTimeInterval: 10)
+        require(
+            app.buttons["home.quick.growth"],
+            "Home did not finish loading",
+            timeout: timeout
+        )
+    }
 
     @discardableResult
     private func require(
